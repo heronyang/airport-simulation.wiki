@@ -9,3 +9,4 @@
 ## Questions to ask
 
 - Which reference listed in the hangout should be read first?
+- What is SARDA framework that applied in ASSET for scheduling?
