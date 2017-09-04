@@ -1,5 +1,11 @@
 # Week 1
 
+## Hangout Meeting (Sep 4)
+
+- Will work on code study and hangout reading separately
+- Will create a list of questions for the meeting on Thrusday
+- Will create a generalized Makefile for the assetplayer
+
 ## Questions to ask
 
 - Which reference listed in the hangout should be read first?
