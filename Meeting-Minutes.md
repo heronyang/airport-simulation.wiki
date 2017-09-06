@@ -10,3 +10,4 @@
 
 - Which reference listed in the hangout should be read first?
 - What is SARDA framework that applied in ASSET for scheduling?
+- What is the STP(Simple Temporal Problem) framework being discussed in the paper with regards to analyzing STN?
