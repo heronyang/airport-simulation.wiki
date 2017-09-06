@@ -12,3 +12,4 @@
 - What is SARDA framework that applied in ASSET for scheduling?
 - What is the STP(Simple Temporal Problem) framework being discussed in the paper with regards to analyzing STN?
 - What do the timestamps or edge labels in STN Graph(Figure 4) mean?
+- Does the existing implementation of the scheduler include the DTMC model described in the "Modeling and Predictive Analysis" section of the paper?
