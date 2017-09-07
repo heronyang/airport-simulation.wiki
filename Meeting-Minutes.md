@@ -8,7 +8,7 @@
 
 ## Questions to ask
 
-- Which reference listed in the hangout should be read first?
+- Which reference listed in the handout should be read first?
 - What is SARDA framework that applied in ASSET for scheduling?
 - What is the STP(Simple Temporal Problem) framework being discussed in the paper with regards to analyzing STN?
 - What do the timestamps or edge labels in STN Graph(Figure 4) mean?
