@@ -8,7 +8,7 @@
 
 ## Questions to ask
 
-- Which reference listed in the handout should be read first?
+- Which reference listed in the handout should be read first? A: "Planning, Scheduling and Monitoring for Airport Surface Operations" and "[Exact and Heuristic Algorithms for Runway Scheduling](https://www.aviationsystemsdivision.arc.nasa.gov/publications/2016/AIAA-2016-4072.pdf)"
 - What is SARDA framework that applied in ASSET for scheduling?
 - What is the STP(Simple Temporal Problem) framework being discussed in the paper with regards to analyzing STN?
 - What do the timestamps or edge labels in STN Graph(Figure 4) mean?
