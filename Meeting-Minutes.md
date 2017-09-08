@@ -20,6 +20,6 @@
 
 # Week 2
 
-## Todo
+
 
 - STP (Simple Temporal Problem) framework
