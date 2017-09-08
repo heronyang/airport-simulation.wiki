@@ -14,6 +14,10 @@
 - What do the timestamps or edge labels in STN Graph(Figure 4) mean?
 - Does the existing implementation of the scheduler include the DTMC model described in the "Modeling and Predictive Analysis" section of the paper? A: No
 
+## Discussion
+
+![Mindmap](https://github.com/heronyang/airport-simulation/raw/master/doc/mindmap.png)
+
 # Week 2
 
 ## Todo
