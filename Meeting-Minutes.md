@@ -20,6 +20,27 @@
 
 # Week 2
 
+Motivation: 
+
+Congestion at key airports as the area in which the traffic capacity problem is most prominent.
+Capacity gain requires construction of new runways and expansion of surface area for taxiing. 
+Capacity gain means more complexity in Air Traffic Control (ATC) operations, increasing risk of human error, operator workload, and the potential for inefficiencies in operations. 
+Capacity gain also means potentially harmful effects on the environment, such as more noise and air pollution, and higher fuel costs for taxiing aircraft.
+The practical difficulties of increasing capacity through airport expansion introduce the desire for enhanced airport ground movement efficiency by the intelligent use of the existing resources.
+
+The problem to be solved is a logistics problem: the coordinated movement of humans and machines to accomplish a complex task: getting arriving aircraft to gates and departing aircraft in the air.
+
+Safety and efficiency in operations are the primary goals. Efficiency means smart planning and scheduling and also being able to use data to make smart predictions.  
+
+Some required capabilities of a decision support tool for airport operations:
+
+Surveillance: provide identification and accurate positional information on aircraft, vehicles, and obstacles within the required area.
+
+Guidance: facilities, information, and advice necessary to provide continuous, unambiguous, and reliable information to keep aircraft or vehicles on the surfaces and assigned routes intended for their use.
+
+Control: Application of measures to prevent collisions, runway incursions and to ensure safe, expeditious and efficient movement.
+
+Route planning and scheduling: The planning and assignment of routes to individual aircraft and vehicles to provide safe, expeditious, and efficient movement from its current position to its intended position.
 
 
 - STP (Simple Temporal Problem) framework
