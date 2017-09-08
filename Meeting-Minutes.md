@@ -10,9 +10,12 @@
 
 - Which reference listed in the handout should be read first? A: "Planning, Scheduling and Monitoring for Airport Surface Operations" and "[Exact and Heuristic Algorithms for Runway Scheduling](https://www.aviationsystemsdivision.arc.nasa.gov/publications/2016/AIAA-2016-4072.pdf)"
 - What is SARDA framework that applied in ASSET for scheduling?
+A: _We described the framework in class using the slides. _
 - What is the STP(Simple Temporal Problem) framework being discussed in the paper with regards to analyzing STN?
+A: _STP is a popular AI-based approach to planning with time. Given a set of events and a set of temporal constraints that describe how these events related to each other (e.g. one event happens before another or has a duration of between 10 and 15 minutes) a shortest path algorithm determines whether the plan is consistent and also allows for a schedule (assignment of start times to events) to be generated. A simple temporal network (STN) is a graphical representation of an STP using nodes for events and links for constraints between events. Note that a STN and a node-link model of an airport are both graphs, but they are different kinds of graph. The nodes of the airport model represent locations at the airport, whereas nodes of an STN represent events. Similarly, links in the airport model represent a path between nodes, whereas links in an STN represent temporal constraints between events._
 - What do the timestamps or edge labels in STN Graph(Figure 4) mean?
-- Does the existing implementation of the scheduler include the DTMC model described in the "Modeling and Predictive Analysis" section of the paper? A: No
+_Edge labels of an STN represent constraints between events. For example, it allows you to represent a constraint like "Event A must happen between 10 and 15 minutes before event B, where A and B are represented as nodes._
+- Does the existing implementation of the scheduler include the DTMC model described in the "Modeling and Predictive Analysis" section of the paper? A: _No. I'm hoping we find ways to incorporate the DTMC model into the scheduler as part of the work for this class._
 
 ## Discussion
 
