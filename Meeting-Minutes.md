@@ -6,7 +6,7 @@
 - Will create a list of questions for the meeting on Thrusday
 - Will create a generalized Makefile for the assetplayer
 
-## Questions to ask
+## Questions to discuss
 
 - Which reference listed in the handout should be read first? A: "Planning, Scheduling and Monitoring for Airport Surface Operations" and "[Exact and Heuristic Algorithms for Runway Scheduling](https://www.aviationsystemsdivision.arc.nasa.gov/publications/2016/AIAA-2016-4072.pdf)"
 - What is SARDA framework that applied in ASSET for scheduling?
@@ -48,7 +48,7 @@ Route planning and scheduling: The planning and assignment of routes to individ
 
 - STP (Simple Temporal Problem) framework
 
-## Questions to ask
+## Questions to discuss
 
 - What's the relation between the state (S) and the sequence (s) in paper "Exact and Heuristic Algorithms for Runway Scheduling"?
 - What's the objective function that we are optimizing? Average delay, last departure or makespan time?
