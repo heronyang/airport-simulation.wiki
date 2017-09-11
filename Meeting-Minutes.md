@@ -47,3 +47,7 @@ Route planning and scheduling: The planning and assignment of routes to individ
 
 
 - STP (Simple Temporal Problem) framework
+
+## Questions to ask
+
+- What's the relation between the state (S) and the sequence (s) in paper "Exact and Heuristic Algorithms for Runway Scheduling"?
