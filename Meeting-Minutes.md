@@ -53,3 +53,8 @@ I uploaded a survey paper on surface movement optimization (ICRAT2010.pdf)
 - What's the objective function that we are optimizing? Average delay, last departure or makespan time?
 - In paper "Exact and Heuristic Algorithms for Runway Scheduling", ILS is able to provide solutions with <10% difference from the optimal solution. Shouldn't this be good enough?
 
+## SFO Node-link model using Open Street Map
+
+[SFO Model]( http://overpass-turbo.eu/s/rFN)
+
+[Node-link Language]( http://wiki.openstreetmap.org/wiki/Aeroways)
