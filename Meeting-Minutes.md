@@ -52,3 +52,4 @@ Route planning and scheduling: The planning and assignment of routes to individ
 
 - What's the relation between the state (S) and the sequence (s) in paper "Exact and Heuristic Algorithms for Runway Scheduling"?
 - What's the objective function that we are optimizing? Average delay, last departure or makespan time?
+- In paper "Exact and Heuristic Algorithms for Runway Scheduling", ILS is able to provide solutions with <10% difference from the optimal solution. Shouldn't this be good enough?
