@@ -45,11 +45,11 @@ Control: Application of measures to prevent collisions, runway incursions and t
 
 Route planning and scheduling: The planning and assignment of routes to individual aircraft and vehicles to provide safe, expeditious, and efficient movement from its current position to its intended position.
 
-
-- STP (Simple Temporal Problem) framework
+I uploaded a survey paper on surface movement optimization (ICRAT2010.pdf)
 
 ## Questions to discuss
 
 - What's the relation between the state (S) and the sequence (s) in paper "Exact and Heuristic Algorithms for Runway Scheduling"?
 - What's the objective function that we are optimizing? Average delay, last departure or makespan time?
 - In paper "Exact and Heuristic Algorithms for Runway Scheduling", ILS is able to provide solutions with <10% difference from the optimal solution. Shouldn't this be good enough?
+
