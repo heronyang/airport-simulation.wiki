@@ -54,6 +54,7 @@ I uploaded a survey paper on surface movement optimization (ICRAT2010.pdf)
 - In paper "Exact and Heuristic Algorithms for Runway Scheduling", ILS is able to provide solutions with <10% difference from the optimal solution. Shouldn't this be good enough?
 - Why the route is randomly picked at first in [simulate.py](https://github.com/heronyang/airport-simulation/blob/8b9ecc2e12ee75237b662db8088d4dbe42012ad0/waqarmalik/assetsimulator/simulate.py#L45)?
 - Why does the [scheduler](https://github.com/heronyang/airport-simulation/blob/8b9ecc2e12ee75237b662db8088d4dbe42012ad0/waqarmalik/assetsimulator/kdfw_scheduler.py#L34) write to its input file instead of reading?
+- It seems that there's no test code in this repo. It may be a good idea to have some (or just a high-level one-line assertion) to make sure things still work while we are making changes.
 
 ## SFO Node-link model using Open Street Map
 
