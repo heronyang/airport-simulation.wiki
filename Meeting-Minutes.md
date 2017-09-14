@@ -69,6 +69,8 @@ I uploaded a survey paper on surface movement optimization (ICRAT2010.pdf)
 
 We could write a script to format this model so that it could be used by the simulator.
 
+Needed by the simulator: `all_routes_pairs.txt`, `nodes.txt`, `links.txt`, `fixes.txt`, `ramp.txt`, and `runways.txt`
+
 ## Paper on Surface route planning uploaded
 
 I uploaded a paper JOSH2014.pdf that uses a variation of a shortest path algorithm to plan routes on a graphical model of an airport. Given a runway sequence (of arrivals and departures) the algorithm will generate a set of shortest paths for each aircraft to (arrival) or from (departure) gates.  
