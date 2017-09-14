@@ -52,6 +52,7 @@ I uploaded a survey paper on surface movement optimization (ICRAT2010.pdf)
 - What's the relation between the state (S) and the sequence (s) in paper "Exact and Heuristic Algorithms for Runway Scheduling"?
 - What's the objective function that we are optimizing? Average delay, last departure or makespan time?
 - In paper "Exact and Heuristic Algorithms for Runway Scheduling", ILS is able to provide solutions with <10% difference from the optimal solution. Shouldn't this be good enough?
+- Why the route is randomly picked at first in [code](https://github.com/heronyang/airport-simulation/blob/8b9ecc2e12ee75237b662db8088d4dbe42012ad0/waqarmalik/assetsimulator/simulate.py#L45)?
 
 ## SFO Node-link model using Open Street Map
 
