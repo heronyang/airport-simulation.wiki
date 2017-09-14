@@ -56,6 +56,11 @@ I uploaded a survey paper on surface movement optimization (ICRAT2010.pdf)
 - Why does the [scheduler](https://github.com/heronyang/airport-simulation/blob/8b9ecc2e12ee75237b662db8088d4dbe42012ad0/waqarmalik/assetsimulator/kdfw_scheduler.py#L34) write to its input file instead of reading? A: scheduler reads its input from socket, so the txt files are for saving the logs. Both input and output text files should be generated from scheduler while the real input is from socket.
 - It seems that there's no test code in this repo. It may be a good idea to have some (or just a high-level one-line assertion) to make sure things still work while we are making changes.
 
+## Code Structure
+
+[Editable page](https://docs.google.com/drawings/d/1D5l_duWetosS1KgiL6Bm_AVDfeLjvnE840hs8EiNDBg/edit?usp=sharing)
+![](https://github.com/heronyang/airport-simulation/raw/master/doc/Code%20Structure.png)
+
 ## SFO Node-link model using Open Street Map
 
 [SFO Model]( http://overpass-turbo.eu/s/rFN)
