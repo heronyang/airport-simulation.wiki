@@ -84,3 +84,4 @@ I uploaded a paper JOSH2014.pdf that uses a variation of a shortest path algorit
 ## Hangout Meeting (Sep 17)
 
 - Project todo list on github repo: https://github.com/heronyang/airport-simulation/projects
+- Will meet on the following Tuesday 4pm
