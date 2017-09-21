@@ -89,3 +89,11 @@ I uploaded a paper JOSH2014.pdf that uses a variation of a shortest path algorit
 
 - Project todo list on github repo: https://github.com/heronyang/airport-simulation/projects
 - Will meet on the following Tuesday 4pm
+
+## Team Meeting (Sep 20)
+
+- Topics
+    - simulation for SFO
+    - simulation for uncertainties
+    - scheduler optimization
+- Scheduler problem definition (see [Scheduler](https://github.com/heronyang/airport-simulation/wiki/Scheduler) page)
