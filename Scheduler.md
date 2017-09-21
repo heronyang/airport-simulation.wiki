@@ -1,3 +1,5 @@
+![](https://github.com/heronyang/airport-simulation/raw/master/figure/scheduler-idea.png)
+
 ## Input
 
 - surface data (airport state)
