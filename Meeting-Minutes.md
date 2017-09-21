@@ -19,7 +19,7 @@ _Edge labels of an STN represent constraints between events. For example, it all
 
 ## Discussion
 
-![Mindmap](https://github.com/heronyang/airport-simulation/raw/master/doc/mindmap.png)
+![Mindmap](https://github.com/heronyang/airport-simulation/raw/master/figure/mindmap.png)
 
 # Week 2
 
@@ -62,12 +62,12 @@ I uploaded a survey paper on surface movement optimization (ICRAT2010.pdf)
 - What is the goal of this project (clear goals)?
 - Can this be defined as a machine learning question as below?
 
-![](https://github.com/heronyang/airport-simulation/raw/master/doc/machine-learning.png)
+![](https://github.com/heronyang/airport-simulation/raw/master/figure/machine-learning.png)
 
 ## Code Structure
 
 [Editable page](https://docs.google.com/drawings/d/1D5l_duWetosS1KgiL6Bm_AVDfeLjvnE840hs8EiNDBg/edit?usp=sharing)
-![](https://github.com/heronyang/airport-simulation/raw/master/doc/Code%20Structure.png)
+![](https://github.com/heronyang/airport-simulation/raw/master/figure/Code%20Structure.png)
 
 ## SFO Node-link model using Open Street Map
 
