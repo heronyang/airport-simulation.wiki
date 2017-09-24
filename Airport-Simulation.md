@@ -91,6 +91,7 @@ A list of flights (flight schedule of a day)
 4. To (airport code)
 5. Airline
 6. Name (ex. AA231)
+7. Gate
 
 ## Runtime Data
 
