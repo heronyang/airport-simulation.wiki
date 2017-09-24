@@ -81,7 +81,7 @@ A generic airport simulation written in Python
 
 ## Schedule (Static, Input from File)
 
-A list of flights
+A list of flights (flight schedule of a day)
 
 ### Flight
 
