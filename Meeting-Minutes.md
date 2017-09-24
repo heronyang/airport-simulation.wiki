@@ -106,3 +106,4 @@ I uploaded a paper JOSH2014.pdf that uses a variation of a shortest path algorit
 
 - Unable to find spot positions in the [SFO Model](http://overpass-turbo.eu/s/rFN).
 - What unit of the coordinate used in the original KDFW data?
+- What is "SOSS Node Num" in `nodes.txt`? Is it just an index for all the nodes?
