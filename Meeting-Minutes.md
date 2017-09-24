@@ -104,6 +104,16 @@ I uploaded a paper JOSH2014.pdf that uses a variation of a shortest path algorit
 
 ### SFO surface data parsing
 
+(nodes.txt)
 - Unable to find spot positions in the [SFO Model](http://overpass-turbo.eu/s/rFN).
 - What unit of the coordinate used in the original KDFW data?
 - What is "SOSS Node Num" in `nodes.txt`? Is it just an index for all the nodes?
+
+(runways.txt)
+- Why "allowed aircraft weight classes" is used only for departure? (maybe we can ignore this first)
+
+(scen-dfw.scenario)
+- Why spot position and runway position is included? Can they be rescheduled by the scheduler?
+- Is the start location just relying on gate number (if departure) and runway number (if arrival)?
+- What is try_time, active_time and turnaround?
+- Is "model" referring to the aircraft model? (It seems not, should be another name of the aircraft model type)
