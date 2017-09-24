@@ -97,3 +97,12 @@ I uploaded a paper JOSH2014.pdf that uses a variation of a shortest path algorit
     - simulation for uncertainties
     - scheduler optimization
 - Scheduler problem definition (see [Scheduler](https://github.com/heronyang/airport-simulation/wiki/Scheduler) page)
+
+# Week 4
+
+## Questions to Discuss
+
+### SFO surface data parsing
+
+- Unable to find spot positions in the [SFO Model](http://overpass-turbo.eu/s/rFN).
+- What unit of the coordinate used in the original KDFW data?
