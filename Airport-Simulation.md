@@ -5,7 +5,7 @@ A generic airport simulation written in Python
 # Design goals
 
 - To design an airport simulation works for multiple airports
-- To works with an external scheduler in runtime 
+- To works with an external scheduler in runtime, and be able to show performances
 - To be extensible for adding new constrains, features in the future
 
 # Data
