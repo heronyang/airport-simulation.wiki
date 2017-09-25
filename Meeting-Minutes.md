@@ -117,3 +117,6 @@ I uploaded a paper JOSH2014.pdf that uses a variation of a shortest path algorit
 - Is the start location just relying on gate number (if departure) and runway number (if arrival)?
 - What is try_time, active_time and turnaround?
 - Is "model" referring to the aircraft model? (It seems not, should be another name of the aircraft model type)
+
+(other)
+- I'm using this file from GitHub, is it okay? https://github.com/whit537/gheat/blob/master/__/lib/python/gmerc.py
