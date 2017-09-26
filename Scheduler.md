@@ -5,17 +5,22 @@
 - surface data (airport state)
 - request (start location, end location, scheduled time, aircraft)
 
-## Constrain
+## Model Constraints
 
 - separation
-- temporal
-- occupancy
+- temporal (start times/ duration)
+- aircraft 
+- connectivity (two locations connected by a path) 
+- airport configuration (runways can be used for either arrival or departure and can be switched)
 
 ## Output
 
-- routes: [e1, e2, ...]
-- spot release time
-- push back time
+Output of planner:
+- routes: [(e1,t1) (e2,t2) ...]
+
+Output of scheduler:
+- spot release (hold/go)
+- push back time (hold/go)
 
 ## Performance
 
@@ -25,7 +30,7 @@
 
 ## note
 
-- taxi time: from leaving spot to take off
+- taxi time: from pushback to take off
 - it's better to stay at gate if delayed when making push back decision
 - run way could be use in some specific direction and it may change
 - dynamic scheduling is more realistic
