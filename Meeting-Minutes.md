@@ -122,3 +122,5 @@ I uploaded a paper JOSH2014.pdf that uses a variation of a shortest path algorit
 - I'm using this file from GitHub, is it okay? https://github.com/whit537/gheat/blob/master/__/lib/python/gmerc.py
 
 ![Planning Architecture](https://github.com/heronyang/airport-simulation/raw/master/figure/PlanningTool_WM.png)
+
+[Practicum Presentation](https://docs.google.com/presentation/d/1MUisyP8tZyePRfBz9I4lOQqS3EmpEnOPgawb9ryM1So/edit?usp=sharing)
