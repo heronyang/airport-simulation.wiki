@@ -105,18 +105,18 @@ I uploaded a paper JOSH2014.pdf that uses a variation of a shortest path algorit
 ### SFO surface data parsing
 
 (nodes.txt)
-- Unable to find spot positions in the [SFO Model](http://overpass-turbo.eu/s/rFN).
-- What unit of the coordinate used in the original KDFW data?
-- What is "SOSS Node Num" in `nodes.txt`? Is it just an index for all the nodes?
+- Unable to find spot positions in the [SFO Model](http://overpass-turbo.eu/s/rFN). RM: It's true that they are not named. You could probably figure them out by identifying the main taxiways and the places where you exit the ramp area onto the taxiways.
+- What unit of the coordinate used in the original KDFW data? RM: Lat-long?
+- What is "SOSS Node Num" in `nodes.txt`? Is it just an index for all the nodes? RM: Yes. SOSS = Surface Operations Simulator and Scheduler 
 
 (runways.txt)
-- Why "allowed aircraft weight classes" is used only for departure? (maybe we can ignore this first)
+- Why "allowed aircraft weight classes" is used only for departure? (maybe we can ignore this first) RM: I think it's because you have to factor in the speed of the aircraft when you do scheduling. And you are only scheduling departures. 
 
 (scen-dfw.scenario)
-- Why spot position and runway position is included? Can they be rescheduled by the scheduler?
-- Is the start location just relying on gate number (if departure) and runway number (if arrival)?
-- What is try_time, active_time and turnaround?
-- Is "model" referring to the aircraft model? (It seems not, should be another name of the aircraft model type)
+- Why spot position and runway position is included? Can they be rescheduled by the scheduler? RM: Yes
+- Is the start location just relying on gate number (if departure) and runway number (if arrival)? RM: Yes
+- What is try_time, active_time and turnaround? RM: Not sure
+- Is "model" referring to the aircraft model? (It seems not, should be another name of the aircraft model type) RM: Where?
 
 (other)
 - I'm using this file from GitHub, is it okay? https://github.com/whit537/gheat/blob/master/__/lib/python/gmerc.py
