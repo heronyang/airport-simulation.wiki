@@ -124,3 +124,9 @@ I uploaded a paper JOSH2014.pdf that uses a variation of a shortest path algorit
 ![Planning Architecture](https://github.com/heronyang/airport-simulation/raw/master/figure/PlanningTool_WM.png)
 
 [Practicum Presentation](https://docs.google.com/presentation/d/1MUisyP8tZyePRfBz9I4lOQqS3EmpEnOPgawb9ryM1So/edit?usp=sharing)
+
+## Discussion
+
+- To modify and try: fixed period, scheduling window, *frequency*
+- Uncertainty: on input data, etc
+
