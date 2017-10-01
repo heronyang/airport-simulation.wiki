@@ -108,3 +108,7 @@ A list of flights (flight schedule of a day)
 
 1. Is occupied
 2. Node
+
+# Todo
+
+- Use openstreetmap data directly
