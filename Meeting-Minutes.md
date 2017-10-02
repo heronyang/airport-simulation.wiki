@@ -142,7 +142,7 @@ Uncertainty with airport surface operations comes from three sources: human deci
 
 Uncertainty can make feasible plans infeasible. For this reason it is necessary to manage uncertainty in operations. For example, if a pushback is delayed, it may not be possible to execute a planned runway ordering.  A change needs to be made to a plan, for example a reordering of the runway sequence, in order to make it feasible again.
 
-#Approaches to Managing Uncertainty 
+### Approaches to Managing Uncertainty 
 
 How do you manage uncertainty? If you had a perfect predictor (a genie or a crystal ball) you could find feasible plans or schedules 'off line' and then simply run them. Because of perfect prediction every decision you make, from pushback to runway, will work. Your model will manage the uncertainty by anticipating all future states of the world. 
 
