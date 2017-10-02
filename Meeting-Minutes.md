@@ -136,7 +136,7 @@ Planning is about generating sequences of actions or events, given some goals yo
 
 Planning for aircraft movement can either result in sequences of locations (routes) for individual flights or sequences (queues) of events (pushback, spot arrival, departure runway). Sometimes sequences are pre-defined; for example, departure or arrival times provide an ordering for pushback sequences (but what happens when two flights have the same departure time?).
 
-# What causes uncertainty?
+### What causes uncertainty?
 
 Uncertainty with airport surface operations comes from three sources: human decision-making, mechanical problems, and changes to the environment. A passenger on a departing flight might take too long finding an overhead bin for his bag. This might delay the pushback time for his flight. Mechanical problems to the aircraft or towing vehicles might delay or cancel a flight. Changes to weather conditions (an afternoon summer thunderstorm) typically delay all incoming and outgoing flights.  
 
