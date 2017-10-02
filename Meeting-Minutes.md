@@ -130,3 +130,24 @@ I uploaded a paper JOSH2014.pdf that uses a variation of a shortest path algorit
 - To modify and try: fixed period, scheduling window, *frequency*
 - Uncertainty: on input data, etc
 
+## Introduction to Planning  and scheduling under uncertainty
+
+Planning is about generating sequences of actions or events, given some goals you want to achieve. Scheduling is about assigning times and resources (gates, taxiways, runways) to actions in a plan. A plan or schedule is feasible if it does not violate any constraints associated with the (planning or scheduling) problem you're trying to solve. Those constraints collectively make up a planning model. (What are the constraints in the airport planning and scheduling problems?)
+
+Planning for aircraft movement can either result in sequences of locations (routes) for individual flights or sequences (queues) of events (pushback, spot arrival, departure runway). Sometimes sequences are pre-defined; for example, departure or arrival times provide an ordering for pushback sequences (but what happens when two flights have the same departure time?).
+
+# What causes uncertainty?
+
+Uncertainty with airport surface operations comes from three sources: human decision-making, mechanical problems, and changes to the environment. A passenger on a departing flight might take too long finding an overhead bin for his bag. This might delay the pushback time for his flight. Mechanical problems to the aircraft or towing vehicles might delay or cancel a flight. Changes to weather conditions (an afternoon summer thunderstorm) typically delay all incoming and outgoing flights.  
+
+Uncertainty can make feasible plans infeasible. For this reason it is necessary to manage uncertainty in operations. For example, if a pushback is delayed, it may not be possible to execute a planned runway ordering.  A change needs to be made to a plan, for example a reordering of the runway sequence, in order to make it feasible again.
+
+#Approaches to Managing Uncertainty 
+
+How do you manage uncertainty? If you had a perfect predictor (a genie or a crystal ball) you could find feasible plans or schedules 'off line' and then simply run them. Because of perfect prediction every decision you make, from pushback to runway, will work. Your model will manage the uncertainty by anticipating all future states of the world. 
+
+At the other extreme of perfect prediction is a purely reactive approach, where you can't anticipate anything about the future. This requires continuously examining the global state of the world (airport surface), comparing it with your plan, and updating the plan on the fly. Specifically, you check at each time frame whether the world conforms to your plan (is the aircraft pushing back from the gate or landing? Is it at the designated spot location?) and if it does not you revise the plan accordingly.
+
+These extremes illustrate that there are two ways of dealing with uncertainty: during planning and during operations. The first can be called model-based or proactive planning; the second can be called sensor-based (model-free) and reactive. Between these extremes there will be hybrid approaches that combine models and sensing. This is the most reasonable approach, because models will always be approximations of the behavior of complex logistic systems (and so you need sensing), but combined in some ways with state information, models will help you produce good plans. 
+
+What do we mean here by good plans? There are many reasons why a plan is good. The quality we're looking for when we talk about 'good at managing uncertainty' is "Robustness". A robust plan is one that remains feasible despite unexpected changes to the operating environment. Discussion question: How can we make a plan robust? Imagine planning in your own life. How do you make your plans robust?
