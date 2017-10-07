@@ -28,3 +28,6 @@ We already have the perfect scenario values in our cases which should be the exp
 **Open questions**
 
 * We want to be able to incorporate a feedback loop to improve this basic model in future. One approach is to improve the way we calculate variance based on the given factors. To identify the optimum weights of the external factors, we might need to run several simulations with different scenario and learn weights via regression.  
+
+**Upcoming**
+POC
