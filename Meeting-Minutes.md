@@ -130,6 +130,8 @@ I uploaded a paper JOSH2014.pdf that uses a variation of a shortest path algorit
 - To modify and try: fixed period, scheduling window, *frequency*
 - Uncertainty: on input data, etc
 
+# Week 5
+
 ## Introduction to Planning  and scheduling under uncertainty
 
 Planning is about generating sequences of actions or events, given some goals you want to achieve. Scheduling is about assigning times and resources (gates, taxiways, runways) to actions in a plan. A plan or schedule is feasible if it does not violate any constraints associated with the (planning or scheduling) problem you're trying to solve. Those constraints collectively make up a planning model. (What are the constraints in the airport planning and scheduling problems?)
@@ -151,3 +153,53 @@ At the other extreme of perfect prediction is a purely reactive approach, where 
 These extremes illustrate that there are two ways of dealing with uncertainty: during planning and during operations. The first can be called model-based or proactive planning; the second can be called sensor-based (model-free) and reactive. Between these extremes there will be hybrid approaches that combine models and sensing. This is the most reasonable approach, because models will always be approximations of the behavior of complex logistic systems (and so you need sensing), but combined in some ways with state information, models will help you produce good plans. 
 
 What do we mean here by good plans? There are many reasons why a plan is good. The quality we're looking for when we talk about 'good at managing uncertainty' is "Robustness". A robust plan is one that remains feasible despite unexpected changes to the operating environment. Discussion question: How can we make a plan robust? Imagine planning in your own life. How do you make your plans robust?
+
+## Hangout Meeting
+
+### Uncertainty Module
+
+[Design Doc](https://github.com/heronyang/airport-simulation/wiki/Uncertainty-Module)
+
+Draft
+
+    class UC:
+        # 1. construct with factor
+       __init__(int factor, int speed_factor, int , TYPE): # ./run.py --factor 1.5 
+       1.5
+        # 2. construct with weather
+        // weather -> factos -> construct with factors
+         self.amount_uc = amount_uc
+      # variables want to add uncertainty
+      
+    P(x,y)= 
+    x= original_value
+    y= factors
+    
+      def get_uncertain_value(original_value, factor, type=SPEED/PILOT_DECISION):
+        return <samle from P>
+        ...
+        ...
+      def get_uncertain_ac_speed(ac_type, original_speed):
+      def get_delay_flights(original_flight):
+      def get_chances_of_pilot_is_sleeping():
+        return _get_uc(
+
+
+
+    class Simulation:
+      self.UC = UC(argv.factor)
+
+- A separate module offering several interfaces for simulation to use
+- Factor value is set in constructor, which will be the input argument specified by the simulation user
+- A constructor using Weather type as input an be developed in the future
+
+### Scheduler
+
+- The current analysis.py is expecting a scenario file mismatching the current one
+- Will write our own analysis.py on evaluating the performance of a scheduler
+
+### Simulation
+
+- Developed link objects, so the routes are drawn on the screen
+- Manually picked the SPOT positions on Google Map, and they are parsed into current code programmatically
+- Working on the SFO airport, will read the schedule file (the scenario file) and draw aircrafts on screen
