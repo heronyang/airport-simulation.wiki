@@ -203,3 +203,7 @@ Draft
 - Developed link objects, so the routes are drawn on the screen
 - Manually picked the SPOT positions on Google Map, and they are parsed into current code programmatically
 - Working on the SFO airport, will read the schedule file (the scenario file) and draw aircrafts on screen
+
+## Questions to Dicuss
+
+- RTA seems to be "expected time for the pilot to reach next node". Usually, does the tower do this kind of command? Or, it simply tell the pilot start moving.
