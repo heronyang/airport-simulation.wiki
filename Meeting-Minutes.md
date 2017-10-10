@@ -208,3 +208,4 @@ Draft
 
 - RTA seems to be "expected time for the pilot to reach next node". Usually, does the tower do this kind of command? Or, it simply tell the pilot start moving.
 - Can we look into the pushback route and the spot position of SFO into details. Are the pushback ways for Gate A1~A12 the red lines here: https://drive.google.com/open?id=1votbJbKKRUF5gDumno4GXOxVLAE&usp=sharing
+- Should we open source?
