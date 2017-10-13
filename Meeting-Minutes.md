@@ -223,3 +223,29 @@ As we've seen, a model of the airport surface planning problem usually starts wi
 (Note: An alternative approach does not deal with assigning discrete times directly but rather solves an ordering problem for each aircraft for each edge or node of the network. So for each node or edge, it assigns 'true' or 'false' to statements of the form 'aircraft i arrives at node n before aircraft j'. The advantage of this approach is that time does not need to be viewed as discrete moments, but rather can be viewed as continuous, which makes solving the problem easier. This is discussed in the paper "The Airport Ground Movement Problem: Past and Current Research and Future Directions" that I posted).
 
 There are two general methods for solving optimization path planning and scheduling problems like we're studying. One method defines the problem using Mixed Integer Linear Programming (MILP); the other main method is Heuristic Search. The MILP approach is discussed in the paper "Optimization of Taxiway Routing and Runway Scheduling", that I posted. 
+
+## Toy Scheduling problem 
+
+This summarizes much of our discussion of the toy problem we discussed in class this week.
+
+Assumptions (for now):
+
+1. Routes predetermined through table look-up; each gate G is associated with a small set of possible routes.
+2. Departures only (arrivals are just departures in reverse) 
+3. A departing flight is a triple (a, G, T) where a is the aircraft id, G is a gate, T is earliest pushback time
+4. A world state is a tuple (t, S = {(a, P, R)}) where t is a time and S is a set of pairs of aircraft, position and route.  
+5. flights (a,G,T) enter the world state (become active) at time t >= T and departs the world after it reaches a designated terminal node (runway). Therefore, at some time Tt, the world state will eventually be (Tt, {}). All flights will be processed.
+6. A schedule D is a list of sequences of positions and times: D = {[ a: (G,t1),(p2,t2),...(pn,tn)]}, where a is the aircraft, G is its gate, and pn is a terminal (runway) node. We are looking for conflict-free schedules.
+7. A conflict occurs at time t if the world state contains a pair (a, P, R1) and (b, P, R2). I.e., two aircraft occupy the same position.
+
+General form of scheduling algorithm:
+
+Input: a set of flight requests
+Output: a schedule D 
+While S in W is not empty:
+	Schedule pushback times 
+	Simulate world state forward in time
+	Re-schedule to remove conflicts
+Return D
+
+Each of the three components of this algorithm can be implemented in different ways. How many ways can you think of? For example, we discussed the idea of 'look-ahead' to anticipate future conflicts. 
