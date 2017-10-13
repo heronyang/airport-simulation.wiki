@@ -241,7 +241,8 @@ Assumptions (for now):
 General form of scheduling algorithm:
 
     Input: a set of flight requests
-    Output: a schedule D 
+    Output: a schedule D
+    Initialize W to (t, S = {(a1, G1, R1) ... (am,Gm,Rm}) containing flights with the earliest pushback time t. 
     While S in W is not empty:
         Schedule pushback times 
         Simulate world state forward in time
