@@ -240,12 +240,12 @@ Assumptions (for now):
 
 General form of scheduling algorithm:
 
-Input: a set of flight requests
-Output: a schedule D 
-While S in W is not empty:
-	Schedule pushback times 
-	Simulate world state forward in time
-	Re-schedule to remove conflicts
-Return D
+    Input: a set of flight requests
+    Output: a schedule D 
+    While S in W is not empty:
+        Schedule pushback times 
+        Simulate world state forward in time
+        Re-schedule to remove conflicts
+    Return D
 
 Each of the three components of this algorithm can be implemented in different ways. How many ways can you think of? For example, we discussed the idea of 'look-ahead' to anticipate future conflicts. 
