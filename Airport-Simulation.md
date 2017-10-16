@@ -29,3 +29,5 @@ Shortest routes between two nodes (including the two end nodes of a link) are ca
 1. links two nodes with distance < 30ft (we assume these 2 nodes are the same spot)
 2. fill in the distance of the two end nodes
 3. run floyd-warshall algorithm to get all shortest path
+
+We should also store the links in each cell of the table so we will be able to find the link in simulation.
