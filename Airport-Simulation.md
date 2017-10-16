@@ -10,105 +10,22 @@ A generic airport simulation written in Python
 
 # Code
 
-[airsim](https://github.com/heronyang/airport-simulation/tree/master/airsim)
+[asset2](https://github.com/heronyang/airport-simulation/tree/master/asset2)
 
-# Data
+# Data Source
 
-## Surface Data (Static, Input from file)
+The simulation will work with different airports as long as the data is loaded under `data/<AIRPORT_CODE>/build/`. Refer to `data/sfo/build/` to see what files are required. Scripts for fetching, parsing, or generating the required data can be placed under `data/<AIRPORT_CODE>/`.
 
-### Airport
+# Link Node Model
 
-1. Name
-2. Geo Rectangle (four corners)
+All surface components are built from nodes or links, where links are composed by nodes. Node represents a geo point, and could be inherited by Gate, Spot Position, etc. Link represents a sequence of nodes and could be inherited by Taxiway, Runway, etc.
 
-### Unit: Node
+# Routing
 
-1. Index
-2. Used by (some point objects like gate, spot position)
-3. Geo Coordinate
+![](https://raw.githubusercontent.com/heronyang/airport-simulation/master/figure/routing-draft.png?token=ABjQ7YF-sDgMqfWQUJjU5Op7-la-uRDPks5Z7ZEtwA%3D%3D)
 
-### Unit: Line
+Shortest routes between two nodes (including the two end nodes of a link) are calculated before simulation starts. The steps of building all route pairs are:
 
-1. Index
-2. Used by (some line objects like runway, taxiway)
-3. List of Node
-
-### NodeImpl: Gate
-
-1. Name
-2. [Node] Geo Coordinate
-
-### NodeImpl: Spot Position
-
-1. Name
-2. [Node] Geo Coordinate
-
-### NodeImpl: Arrival Node
-
-1. Name
-2. [Node] Geo Coordinate
-
-### NodeImpl: Departure Node
-
-1. Name
-2. [Node] Geo Coordinate
-
-### NodeImpl: Runway Crossing Node
-
-1. Name
-2. [Node] Geo Coordinate
-
-### LineImpl: Taxi Way (Gate to Spot)
-
-1. Name
-2. [Line] Geo Line
-3. Available direction
-
-### LineImpl: Taxi Way (Spot to Runway)
-
-1. Name
-2. [Line] Geo Line
-3. Available direction
-
-### LineImpl: Runway
-
-1. Name
-2. [Line] Geo Line
-3. Available direction
-
-## Aircraft Data (Static, Input from File)
-
-1. Model Name
-2. Type (Small, Large, etc)
-3. Seperation Metrix
-4. Capacity (# of people)
-
-## Schedule (Static, Input from File)
-
-A list of flights (flight schedule of a day)
-
-### Flight
-
-1. Type: departure or arrival
-2. Scheduled time
-3. From (airport code)
-4. To (airport code)
-5. Airline
-6. Name (ex. AA231)
-7. Gate
-
-## Runtime Data
-
-### A. RuntimeRunway
-
-1. Queue of aircrafts
-2. Runway
-
-### B. RuntimeNode
-
-1. Is occupied
-2. Node
-
-# Todo
-
-- Use openstreetmap data directly
+1. links two nodes with distance < 30ft (we assume these 2 nodes are the same spot)
+2. fill in the distance of the two end nodes
+3. run floyd-warshall algorithm to get all shortest path
