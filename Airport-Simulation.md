@@ -31,3 +31,22 @@ Shortest routes between two nodes (including the two end nodes of a link) are ca
 3. run floyd-warshall algorithm to get all shortest path
 
 We should also store the links in each cell of the table so we will be able to find the link in simulation.
+
+# Flow
+
+```
+start() {
+  airport_state <- init
+  conflicts <- 0
+  while(every T_SCHEDULE_RATE) {
+    schedule = scheduler.get_best_schedule(airport_state, simulation = this)
+    airport_state = this.get_next_state(airport_state, schedule, T_SCHEDULE_RATE, NULL)
+    conflicts += airport_state.get_conflicts()
+  }
+}
+
+// Can be accessed by scheduler
+get_next_state(airport_state, schedule, time_after, uncertainty_module) {
+  ...
+}
+```
