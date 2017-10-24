@@ -251,6 +251,6 @@ General form of scheduling algorithm:
 
 Each of the three components of this algorithm can be implemented in different ways. How many ways can you think of? For example, we discussed the idea of 'look-ahead' to anticipate future conflicts. 
 
-# Architecture for complete system (from the whiteboard figure last week)
+## Architecture for complete system (from the whiteboard figure last week)
 
 ![](https://github.com/heronyang/airport-simulation/raw/master/figure/Arch.png)
