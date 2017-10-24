@@ -250,3 +250,5 @@ General form of scheduling algorithm:
     Return D
 
 Each of the three components of this algorithm can be implemented in different ways. How many ways can you think of? For example, we discussed the idea of 'look-ahead' to anticipate future conflicts. 
+
+![](https://github.com/heronyang/airport-simulation/raw/master/figure/arch.png)
