@@ -261,6 +261,7 @@ Each of the three components of this algorithm can be implemented in different w
 2. Three time parameters are added, users can set the parameters they want or they can use the default ones. Check: https://github.com/heronyang/airport-simulation/blob/asset2/asset2/simulator.py
 3. Cache is implemented for routing table. The routing expert will calculate the routing table for the first time, the result will be saved under `cache/` in a binary format. The routing expert will use the calculated routing table if they found the cached one.
 4. New departure flights will be added to the airport based on its `appear_time` listed in the scenario file.
+5. Updated the README file in order to let every setup the environment successfully, please let me (Heron) know if any problem encountered. https://github.com/heronyang/airport-simulation/tree/asset2/asset2
 
 ## Routing Problem
 
