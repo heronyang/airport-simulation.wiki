@@ -257,9 +257,10 @@ Each of the three components of this algorithm can be implemented in different w
 
 ## Simulation Update
 
-Flow prototyped on branch `asset2`. Check scheduler file for learning the input/output format of a scheduler.
-
-https://github.com/heronyang/airport-simulation/blob/asset2/asset2/scheduler.py
+1. Flow prototyped on branch `asset2`. Check scheduler file for learning the input/output format of a scheduler. The scheduler is able to access the airport state, the scenario, or ask the simulation `expected_state_after` https://github.com/heronyang/airport-simulation/blob/asset2/asset2/scheduler.py
+2. Three time parameters are added, users can set the parameters they want or they can use the default ones. Check: https://github.com/heronyang/airport-simulation/blob/asset2/asset2/simulator.py
+3. Cache is implemented for routing table. The routing expert will calculate the routing table for the first time, the result will be saved under `cache/` in a binary format. The routing expert will use the calculated routing table if they found the cached one.
+4. New departure flights will be added to the airport based on its `appear_time` listed in the scenario file.
 
 ## Routing Problem
 
