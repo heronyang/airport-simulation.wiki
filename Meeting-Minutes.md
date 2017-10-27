@@ -254,3 +254,15 @@ Each of the three components of this algorithm can be implemented in different w
 ## Architecture for complete system (from the whiteboard figure last week)
 
 ![](https://github.com/heronyang/airport-simulation/raw/master/figure/Arch.png)
+
+## Simulation Update
+
+Flow prototyped on branch `asset2`. Check scheduler file for learning the input/output format of a scheduler.
+
+https://github.com/heronyang/airport-simulation/blob/asset2/asset2/scheduler.py
+
+## Routing Problem
+
+OpenStreet data is not a perfect link-node model, so
+1. there's no way to link to a node located on the middle of a link
+2. some links are not well separated like way/157111111 and way/157111112
