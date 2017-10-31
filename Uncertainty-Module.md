@@ -53,6 +53,10 @@ POC
 In simulation:
 
 ```
+$ ./simulator --airport sfo --uncertainty-config-file uncertainty_params/high.ini
+```
+
+```
 from uncertainty import Uncertainty
 class Simulation:
   uncertainty = Uncertainty()
