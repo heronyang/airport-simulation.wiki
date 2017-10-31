@@ -31,3 +31,40 @@ We already have the perfect scenario values in our cases which should be the exp
 
 **Upcoming**
 POC
+
+---
+
+## Comment (Heron)
+
+- Will .ini file better than tsv files?
+- What about putting the parameters under `uncertainty_params/`? Like:
+
+```
+.
+├── uncertainty.py
+└── uncertainty_params
+    ├── default.ini
+    ├── high.ini
+    └── low.ini
+```
+
+- Integration with the simulator could be like this:
+
+In simulation:
+
+```
+from uncertainty import Uncertainty
+class Simulation:
+  uncertainty = Uncertainty()
+...
+  uncertainty.setConfigFile(params.uncertain_config_file)
+```
+
+In usage:
+
+```
+from simulation import Simulation
+
+uc = Simulation.uncertainty
+aircraft.move_at_v(uc.get_uncertain_on(self.expected_v))
+````
