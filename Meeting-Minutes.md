@@ -277,4 +277,5 @@ https://raw.githubusercontent.com/heronyang/airport-simulation/master/figure/ASS
 
 ## System Snapshot
 
-![](https://github.com/heronyang/airport-simulation/raw/master/figure/snapshot.png)
+The figure below illustrates the state of the system after the schedule has finished its work of updating the schedule for the time window starting at 'now' (the current world state) to the end of the scheduling window.  
+![](https://github.com/heronyang/airport-simulation/raw/master/figure/snap.png)
