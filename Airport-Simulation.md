@@ -34,19 +34,5 @@ We should also store the links in each cell of the table so we will be able to f
 
 # Flow
 
-```
-start() {
-  airport_state <- init
-  conflicts <- 0
-  while(every T_SCHEDULE_RATE) {
-    schedule = scheduler.get_best_schedule(airport_state, simulation = this)
-    airport_state = this.get_next_state(airport_state, schedule, T_SCHEDULE_RATE, NULL)
-    conflicts += airport_state.get_conflicts()
-  }
-}
-
-// Can be accessed by scheduler
-get_next_state(airport_state, schedule, time_after, uncertainty_module) {
-  ...
-}
-```
+![](https://raw.githubusercontent.com/heronyang/airport-simulation/master/figure/ASSET2%20-%20Sequential%20Diagram.png?token=ABjQ7UJ-xJmFR56M7MaE0F9P2qBxVj_Tks5aAYliwA%3D%3D)
+https://raw.githubusercontent.com/heronyang/airport-simulation/master/figure/ASSET2%20-%20Sequential%20Diagram.png?token=ABjQ7UJ-xJmFR56M7MaE0F9P2qBxVj_Tks5aAYliwA%3D%3D
