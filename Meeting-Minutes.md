@@ -268,3 +268,9 @@ Each of the three components of this algorithm can be implemented in different w
 OpenStreet data is not a perfect link-node model, so
 1. there's no way to link to a node located on the middle of a link
 2. some links are not well separated like way/157111111 and way/157111112
+
+## ASSET2 Flow
+
+![](https://raw.githubusercontent.com/heronyang/airport-simulation/master/figure/ASSET2%20-%20Sequential%20Diagram.png?token=ABjQ7UJ-xJmFR56M7MaE0F9P2qBxVj_Tks5aAYliwA%3D%3D)
+
+https://raw.githubusercontent.com/heronyang/airport-simulation/master/figure/ASSET2%20-%20Sequential%20Diagram.png?token=ABjQ7UJ-xJmFR56M7MaE0F9P2qBxVj_Tks5aAYliwA%3D%3D
