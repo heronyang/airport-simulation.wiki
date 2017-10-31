@@ -61,7 +61,9 @@ from uncertainty import Uncertainty
 class Simulation:
   uncertainty = Uncertainty()
 ...
-  uncertainty.setConfigFile(params.uncertain_config_file)
+  def __init__():
+    ...
+    uncertainty.setConfigFile(params.uncertain_config_file)
 ```
 
 In usage:
