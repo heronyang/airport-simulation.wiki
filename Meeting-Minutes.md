@@ -292,3 +292,7 @@ There are different categories of SSPP. Offline SSPPs do not consider any feedba
 How does this literature relate to our work? First, we are focusing currently on scheduling pushback and release times rather than paths. But there is an underlying online dynamic stochastic path planning problem we are looking at. Secondly, we're not solving a single path planning problem but a number of path planning problems, one for each aircraft. This leads to the need of generating paths that are optimal with respect to traffic flow as well as shortest paths. Traffic flow is related to delays and also to safety problems. There is work currently being done solving 'multi-agent' shortest path planning (MAPP) or 'path-finding' (MAPF) problems. We have partnered with a group from USC who specializes in MAPF algorithms. 
 
 I am not aware of any group looking at Stochastic MAPF problems, aside from us.
+
+## Scheduling with Conflicts
+![](https://github.com/heronyang/airport-simulation/raw/master/figure/conflict.png)
+![](https://github.com/heronyang/airport-simulation/raw/master/figure/example1.png)
