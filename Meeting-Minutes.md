@@ -280,3 +280,13 @@ https://raw.githubusercontent.com/heronyang/airport-simulation/master/figure/ASS
 The figure below illustrates the state of the system after the schedule has finished its work of updating the schedule for the time window starting at 'now' (the current world state) to the end of the scheduling window. Blue balls indicate events that have happened in the past (aircraft being at a certain location on the airport surface). White balls indicate expected future events (future release times from gates and future positions of aircraft on the surface, as assigned by the scheduler and predicted by the simulator). Blue dotted lines mean that the aircraft has not moved between the past and now (for example, it has remained at the gate). Black dotted lines indicate that the times between the two balls have not been scheduled yet. The black balls indicate terminal locations, which are known at scheduling time (for example, gates or runways). 
 
 ![](https://github.com/heronyang/airport-simulation/raw/master/figure/snap.png)
+
+## Stochastic Shortest Path Problems
+
+There is much work on solving stochastic shortest path problems (SSPP), which are exactly those with graphs comprised of links that are random variables. The simplest shortest path definition is then a path with the shortest expected cost. But there are other formulations of the problem that arise from the fact that mostly you want to balance risk with confidence. 
+
+There are different categories of SSPP. Offline SSPPs do not consider any feedback from the environment while the path is being traversed. On-line SSPPs do consider such feedback. In addition, there is a distinction between static and dynamic link costs; static costs are ones that do not change over time, and dynamic costs are costs that do. For example, a link between to airport surface locations may be dynamic, because the travel costs might change due to time of day. 
+
+How does this literature relate to our work? First, we are focusing currently on scheduling pushback and release times rather than paths. But there is an underlying online dynamic stochastic path planning problem we are looking at. Secondly, we're not solving a single path planning problem but a number of path planning problems, one for each aircraft. This leads to the need of generating paths that are optimal with respect to traffic flow as well as shortest paths. Traffic flow is related to delays and also to safety problems. There is work currently being done solving 'multi-agent' shortest path planning (MAPP) or 'path-finding' (MAPF) problems. We have partnered with a group from USC who specializes in MAPF algorithms. 
+
+I am not aware of any group looking at Stochastic MAPF problems, aside from us.
