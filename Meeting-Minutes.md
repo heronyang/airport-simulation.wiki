@@ -279,6 +279,8 @@ https://raw.githubusercontent.com/heronyang/airport-simulation/master/figure/ASS
 
 The figure below illustrates the state of the system after the schedule has finished its work of updating the schedule for the time window starting at 'now' (the current world state) to the end of the scheduling window. Blue balls indicate events that have happened in the past (aircraft being at a certain location on the airport surface). White balls indicate expected future events (future release times from gates and future positions of aircraft on the surface, as assigned by the scheduler and predicted by the simulator). Blue dotted lines mean that the aircraft has not moved between the past and now (for example, it has remained at the gate). Black dotted lines indicate that the times between the two balls have not been scheduled yet. The black balls indicate terminal locations, which are known at scheduling time (for example, gates or runways). 
 
+Note: I updated the slide after our discussion on 11/1 to show one idea of a flexible schedule horizon, in this case to allow the end of the horizon to expand to allow unscheduled links to be scheduled. Recall that the motivation for this is to avoid delays in the world to be caused by the scheduler. 
+
 ![](https://github.com/heronyang/airport-simulation/raw/master/figure/snap.png)
 
 ## Stochastic Shortest Path Problems
