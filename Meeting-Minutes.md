@@ -296,3 +296,7 @@ I am not aware of any group looking at Stochastic MAPF problems, aside from us.
 ## Scheduling with Conflicts
 ![](https://github.com/heronyang/airport-simulation/raw/master/figure/conflict.png)
 ![](https://github.com/heronyang/airport-simulation/raw/master/figure/example1.png)
+
+## Code Update
+
+`ASSET2` implementation had been updated according to last meeting conclusion. See: https://github.com/heronyang/airport-simulation/commit/6995fa8924305e9417000fcd5fba59f0aa2be107
