@@ -300,3 +300,8 @@ I am not aware of any group looking at Stochastic MAPF problems, aside from us.
 ## Code Update
 
 `ASSET2` implementation had been updated according to last meeting conclusion. See: https://github.com/heronyang/airport-simulation/commit/6995fa8924305e9417000fcd5fba59f0aa2be107
+
+## Example 2
+
+How can we quantitatively measure tightness of schedule? What schedule properties lead to possible conflicts if there are unexpected delays?
+![](https://github.com/heronyang/airport-simulation/raw/master/figure/ex2.png)
