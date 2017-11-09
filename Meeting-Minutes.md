@@ -324,10 +324,15 @@ This week (11/8) we talked about schedule tightness. Tightness measures the over
 For example, here’s a schedule for Example 2:
 
 R: 2,2; 4,5;   5,10 
+
 G: 1,1; 3,4;   4,9;   5,14
+
 B: 0,0; 3,3;   4,8;   5,13
+
 O: 6,2; 7,10; 3,12; 4,17; 2,20
+
 Y: 6,4;  7,12; 8,16; 9,18; 3,23; 1,26
+
 N: 6,6; 7,14; 8,18; 9,20; 3,25;  0,28
 
 How tight is this schedule? Consider node 4. We have aircraft going through this node at times 5, 8, 9 and 17. So it’s a little tight because there’s only a space of 1 time unit at some point. Similarly, node 6 is occupied at times 2 4 and 6. So in general it’s a little less tight than node 4. 
