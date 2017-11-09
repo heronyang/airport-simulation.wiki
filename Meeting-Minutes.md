@@ -317,4 +317,26 @@ Similarly, a scenario entry  (DEP AA361 R1 G4 700) could mean ‘Flight AA361 is
 One kind of uncertainty involves when an aircraft ‘actually’ enters the scheduling system. The arrival flight could enter the system at 510 rather than 500, or the departure flight could be ready to depart from the gate at time 704 rather than 700. Note that ‘delay in ready to depart’ is not the same as ‘delay in departure’.  Delay in departure is when the scheduler says ‘pushback’ but the aircraft does not, whereas ‘delay in ready to depart’ means that it is not ready to pushback. 
 
 Another kind of uncertainty involves when an aircraft ‘actually’ leaves the scheduling system. Here we assume there is an asymmetry here between terminal nodes for gates and terminal nodes for runways.  Specifically, for arrivals, once an aircraft is at a gate it instantly leaves the scheduling system (actually this is not realistic because a flight that arrives at a gate need to remain in the system because it may soon depart for somewhere else but we can ignore this for now). On the other hand, let’s assume that a departing flight can be delayed at a terminal runway node. Why? So we can model a runway queue! So a runway terminal node is a special kind of node in the system because multiple aircraft can be at the node at the same time, unlike any other kind of node. Note the runway queue size is completely determined by take off uncertainty. The time an aircraft leaves the scheduling system (enters the runway) is a random variable. But unlike all other nodes, which are not queues, there is no conflict if many departing aircraft enter a runway terminal node.
- 
+ ## Notes on Schedule Tightness
+
+This week (11/8) we talked about schedule tightness. Tightness measures the overall spacing between aircraft. A tight schedule is one where the aircraft don’t have a lot of space between them. Tightness is related to robustness because if there is unexpected delay for one aircraft, the overall effect is delay everywhere else in the schedule. If we can have a measure of tightness, we might be able to make intelligent decisions about how often we need to reschedule, given the chance of uncertainty.
+
+For example, here’s a schedule for Example 2:
+R: 2,2; 4,5;   5,10 
+G: 1,1; 3,4;   4,9;   5,14
+
+B: 0,0; 3,3;   4,8;   5,13
+
+O: 6,2; 7,10; 3,12; 4,17; 2,20
+
+Y: 6,4;  7,12; 8,16; 9,18; 3,23; 1,26
+
+N: 6,6; 7,14; 8,18; 9,20; 3,25;  0,28
+
+How tight is this schedule? Consider node 4. We have aircraft going through this node at times 5, 8, 9 and 17. So it’s a little tight because there’s only a space of 1 time unit at some point. Similarly, node 6 is occupied at times 2 4 and 6. So in general it’s a little less tight than node 4. 
+
+Suppose we define node tightness as the minimal time difference between consecutive visits to the node. So in this example tightness(4) = 1 and tightness(6) = 2. Then suppose we define schedule tightness as the average of the node tightness for all the nodes (alternatively we could define schedule tightness as the minimal node tightness: then a schedule is as tight as its tightest node). 
+
+We can control the effects of unexpected delays on tight schedules in two ways: by re-planning more often or by imposing tightness constraints during scheduling. An example of a tightness constraint is: no schedule should have a tightness less than 3. Notice that this amounts to a new definition of ‘conflict’. We’ve been defining conflict as ‘no two aircraft can occupy the same node at the same time’. We could revise this as ‘no two aircraft can occupy the same node within 3 time units’. In this case, the above schedule would violate this constraint and would not be generated. 
+
+Probably a better approach is to tie tightness to the the amount of re-planning that is done. If you generate a schedule that is ‘loose’ then you expect unexpected delays to have no effect on the ability to the schedule to be executed without conflict. So you don’t need to reschedule often. Conversely, if you generate a tight schedule then you need to monitor the world for unexpected delays to avoid conflict.
