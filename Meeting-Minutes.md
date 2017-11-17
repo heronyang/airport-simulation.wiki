@@ -372,11 +372,15 @@ The other thing we can do is re-plan. This can be viewed as a sort of re-calibra
 
 To set up the experiment we need to 
 
-generate many schedules that differ in tightness. We could generate at least 50 schedules for a range that represents high tightness (1-5) medium tightness (6-10) and low tightness (11-15). Maybe other ranges are more meaningful.
-have a procedure for detecting run-time conflicts (the simulator should halt at that point)
-have a control parameter that allows for changing the amount of uncertainty during simulation. 
-have a re-planning capability and a parameter that controls the amount of re-planning performed.
-have a way to collect statistics counting the number of conflicts that occur, for schedules of varying tightness and for varying degrees of uncertainty. 
+1. generate many schedules that differ in tightness. We could generate at least 50 schedules for a range that represents high tightness (1-5) medium tightness (6-10) and low tightness (11-15). Maybe other ranges are more meaningful.
+
+2. have a procedure for detecting run-time conflicts (the simulator should halt at that point)
+
+3. have a control parameter that allows for changing the amount of uncertainty during simulation. 
+
+4. have a re-planning capability and a parameter that controls the amount of re-planning performed.
+
+5. have a way to collect statistics counting the number of conflicts that occur, for schedules of varying tightness and for varying degrees of uncertainty. 
 
 Test 1 (See figure). In this test the goal is to measure the effects of schedule tightness on the amount of run-time conflicts, for varying degrees of uncertainty. With no uncertainty, there are never any conflicts, no matter how tight or loose the schedule is. When you inject uncertainty, you expect a curve that peaks at the tightest schedules (tightness = 1) and goes down with less tight schedules. With more uncertainty, the curve starts higher and degrades to 0 more slowly with less tightness. Let’s see what those curves look like. 
 
