@@ -35,4 +35,4 @@ We should also store the links in each cell of the table so we will be able to f
 # Flow
 
 ![](https://raw.githubusercontent.com/heronyang/airport-simulation/master/doc/figure/ASSET2%20-%20Sequential%20Diagram.png?token=ABjQ7UJ-xJmFR56M7MaE0F9P2qBxVj_Tks5aAYliwA%3D%3D)
-https://raw.githubusercontent.com/heronyang/airport-simulation/master/figure/ASSET2%20-%20Sequential%20Diagram.png?token=ABjQ7UJ-xJmFR56M7MaE0F9P2qBxVj_Tks5aAYliwA%3D%3D
+https://raw.githubusercontent.com/heronyang/airport-simulation/master/doc/figure/ASSET2%20-%20Sequential%20Diagram.png?token=ABjQ7UJ-xJmFR56M7MaE0F9P2qBxVj_Tks5aAYliwA%3D%3D
