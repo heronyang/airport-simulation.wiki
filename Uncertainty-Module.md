@@ -9,7 +9,7 @@ A generic uncertainty module written in Python.
 
 We will use normal distribution to model uncertainty at various places in our simulator. The uncertainty can be thought of as variance around the mean for a gaussian distribution and hence the problem reduces to finding the ideal variance to model uncertainty using different factors. Not only do we need to know the factors that should account the variance/uncertainty but also their relation to uncertainty. For instance, frequency of scheduling for the simulator has an inverse relation to uncertainty i.e more the frequency, lesser the model uncertainty. This module will be extensible for adding new factors for uncertainty later on. The basic block diagram for the module is shown below:
 
-![](https://github.com/heronyang/airport-simulation/raw/master/figure/uncertainty_approach.jpeg)
+![](https://github.com/heronyang/airport-simulation/raw/master/doc/figure/uncertainty_approach.jpeg)
 
 **Model Inputs**
 * **Scenario file** - The original scenario file without perturbations .i.e perfect scenario. The format should be TSV.
