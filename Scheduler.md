@@ -1,4 +1,4 @@
-![](https://github.com/heronyang/airport-simulation/raw/master/figure/scheduler-idea.png)
+![](https://github.com/heronyang/airport-simulation/raw/master/doc/figure/scheduler-idea.png)
 
 ## Input
 
