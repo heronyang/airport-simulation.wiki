@@ -22,7 +22,7 @@ All surface components are built from nodes or links, where links are composed b
 
 # Routing
 
-![](https://raw.githubusercontent.com/heronyang/airport-simulation/master/figure/routing-draft.png?token=ABjQ7YF-sDgMqfWQUJjU5Op7-la-uRDPks5Z7ZEtwA%3D%3D)
+![](https://raw.githubusercontent.com/heronyang/airport-simulation/master/doc/figure/routing-draft.png?token=ABjQ7YF-sDgMqfWQUJjU5Op7-la-uRDPks5Z7ZEtwA%3D%3D)
 
 Shortest routes between two nodes (including the two end nodes of a link) are calculated before simulation starts. The steps of building all route pairs are:
 
@@ -34,5 +34,5 @@ We should also store the links in each cell of the table so we will be able to f
 
 # Flow
 
-![](https://raw.githubusercontent.com/heronyang/airport-simulation/master/figure/ASSET2%20-%20Sequential%20Diagram.png?token=ABjQ7UJ-xJmFR56M7MaE0F9P2qBxVj_Tks5aAYliwA%3D%3D)
+![](https://raw.githubusercontent.com/heronyang/airport-simulation/master/doc/figure/ASSET2%20-%20Sequential%20Diagram.png?token=ABjQ7UJ-xJmFR56M7MaE0F9P2qBxVj_Tks5aAYliwA%3D%3D)
 https://raw.githubusercontent.com/heronyang/airport-simulation/master/figure/ASSET2%20-%20Sequential%20Diagram.png?token=ABjQ7UJ-xJmFR56M7MaE0F9P2qBxVj_Tks5aAYliwA%3D%3D
