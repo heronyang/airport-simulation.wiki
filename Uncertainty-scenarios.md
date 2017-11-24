@@ -8,7 +8,7 @@ There are many points in the simulation model where we can inject uncertainty to
 
 * **Pilot decision** - This could mean pilot decision to wait at a certain point which could affect flights before and after it. In any case, this can be modeled as point uncertainty or binary parameter which would mimic if the pilot did move the vehicle or not.
 
-* **Uncertainty at terminal nodes - Distinction between appear time and actual appear time for scheduler as terminal nodes are more prone to uncertainty.
+* **Uncertainty at terminal nodes** - Distinction between appear time and actual appear time for scheduler as terminal nodes are more prone to uncertainty.
 
 Factors to consider while determining how much uncertainty to apply.
 * **Rescheduling frequency** - Inversely proportional
