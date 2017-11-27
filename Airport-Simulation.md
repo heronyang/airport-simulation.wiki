@@ -8,10 +8,6 @@ A generic airport simulation written in Python
 - To works with an external scheduler in runtime, and be able to show performances
 - To be extensible for adding new constrains, features in the future
 
-# Code
-
-[asset2](https://github.com/heronyang/airport-simulation/tree/master/asset2)
-
 # Data Source
 
 The simulation will work with different airports as long as the data is loaded under `data/<AIRPORT_CODE>/build/`. Refer to `data/sfo/build/` to see what files are required. Scripts for fetching, parsing, or generating the required data can be placed under `data/<AIRPORT_CODE>/`.
