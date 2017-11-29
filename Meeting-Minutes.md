@@ -390,5 +390,5 @@ Test 2. In this test, we fix the level of tightness and measure the effect of di
 
 ## Todo
 
-- Adds max-span in result
-- Checks number of flights departured
+- Adds makespan in result. Makespan is a common measure of quality of schedule. Specifically, the makespan of a schedule is the time that the last aircraft is scheduled to "leave the system" (not, of course, the time it actually departs). 
+- Checks number of flights departed.
