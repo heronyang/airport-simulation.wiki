@@ -404,3 +404,7 @@ This shows that it's better to aim for the tightest schedule you can, given the 
 # Independent Study (Spring Semester)
 
 Check [Independent Study](https://github.com/heronyang/airport-simulation/projects/2) for progress like todos.
+
+## Paper discussion
+
+[This page](https://github.com/heronyang/airport-simulation/wiki/Reference)
