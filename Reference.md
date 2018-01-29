@@ -1,10 +1,10 @@
 [Shared folder](https://drive.google.com/drive/folders/1gBfD6McB3KWFzfJhZ1ygFdNxEbBFcbEg) (Click on request access for the first time)
 
-REIF 1979: Complexity of the Generalized Mover's Problem
+**REIF 1979: Complexity of the Generalized Mover's Problem**
 
 - NP-hard problem
 
-Atkin 2010: The airport ground movement problem: past and current research and future directions
+**Atkin 2010: The airport ground movement problem: past and current research and future directions**
 
 - the airport ground movement problem = routing and scheduling problem
 - constraints
@@ -21,3 +21,10 @@ Atkin 2010: The airport ground movement problem: past and current research and f
   - minimizing the total taxi time
   - minimizing the makespan
   - multi-objective problem (ex. penalizing deviations from a scheduled time of departure/arrival)
+- existing models
+  - mixed integer linear programming (MILP) formulations: "in the first step, a relaxed MULP formulation was solved, and no guarantees were given for a conflict-free solution. An iterative procedure was then applied, where additional constraints were added where they were necessary to avoid any conflicts detected in the previous iteration. This was repeated until a conflict-free schedule was found" -> [clare2009]
+    - problem: too hard/complex to solve
+  - genetic algorithm (GA) models
+    - "maintain a population of candidate solutions, have a method (called a fitness function) for evaluating solutions and apply a selection mechanism to guide the algorithm towards good solutions"
+    - "a correct encoding of the problem can be key for the successful application of a GA" (a good simulation like ours?)
+- future direction: "robustness and uncertainty"
