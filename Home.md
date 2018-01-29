@@ -1,1 +1,1 @@
-Welcome to the airport-simulation wiki!
+* [Meeting Minutes](https://github.com/heronyang/airport-simulation/wiki/Meeting-Minutes)
