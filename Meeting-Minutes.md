@@ -409,6 +409,10 @@ Check [Independent Study](https://github.com/heronyang/airport-simulation/projec
 
 [This page](https://github.com/heronyang/airport-simulation/wiki/Reference)
 
+## Problem
+
+![](https://github.com/heronyang/airport-simulation/raw/master/doc/independent-study/figure/problem.png)
+
 ## Questions to discuss
 
 - Our approach belongs to MILP or GA?
