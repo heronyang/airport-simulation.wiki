@@ -40,3 +40,17 @@
 - "Managing uncertainty": time uncertainty, speed uncertainty
 - Allen's algebra (13 relations to compare two intervals)
 - Drawback: "controlling the aircraft speed to ensure separation may lead to unexpected situations where the aircraft speed is very small; as separation constraint is only verified on nodes (and not on edges), a situation where several aircrafts are slowly moving on a busy taxiway is possible"
+
+**Solveling2012: Stochastic programming methods for scheduling of airport runway operations under uncertainty (thesis)**
+
+- Nice summary: "the goal of the airport runway scheduling problem is to schedule a set of aircraft and minimize a given objective while maintaining separation requirements and enforcing other operational constraints
+- The first part, two-stage stochastic integer programming model. The practically implementable truncated versions of the proposed solution algorithm almost always produce very high-quality solution
+- The second part, sampling based stochastic program
+- When applied to runway scheduling, the algorithm is able to produce schedules with makespans that are 5% to 7& shorter than those obtained by optimal deterministic methods
+- We can found separation requirements in the table.
+- Good point: "Researchers often focus on the decision problem without consideration of the control problem, which can lead to models giving solutions that cannot be implemented in practice."
+- Due to unpredictable factors such as weather, pilot behavior, surface traffic, and other circumstances, deviations from the estimated input parameters are inevitable -> uncertainty
+- Stochastic program
+  - the input data to a stochastic model is not known with certainty at the time the model is evaluated
+  - an optimization model where the uncertain input parameters have known probability distributions
+  - first stage decision: uncertainty is realized; second stage decision: a resource decision
