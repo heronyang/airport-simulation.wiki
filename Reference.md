@@ -35,7 +35,7 @@
 - Use Heathrow airport containing up to 240 aircrafts (122 arrivals), 126 node, 9am to 12 noon
 - [Background and Motivation](https://github.com/heronyang/airport-simulation/wiki/Background-and-Motivation/_edit)
 
-**An Iterative A* Algorithm for Planning of Airport Ground Movements**
+**An Iterative A\* Algorithm for Planning of Airport Ground Movements**
 
 - "Managing uncertainty": time uncertainty, speed uncertainty
 - Allen's algebra (13 relations to compare two intervals)
