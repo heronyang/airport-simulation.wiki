@@ -408,3 +408,10 @@ Check [Independent Study](https://github.com/heronyang/airport-simulation/projec
 ## Paper discussion
 
 [This page](https://github.com/heronyang/airport-simulation/wiki/Reference)
+
+## Questions to discuss
+
+- Our approach belongs to MILP or GA?
+- What are the virtual nodes?
+- [Clare 2009] Why it's globally optimal?
+- How will we define robustness?
