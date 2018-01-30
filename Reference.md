@@ -34,3 +34,9 @@
 - Receding Horizon (RH) formulation and use of iteration in the avoidance constraints allows the scalability of the baseline algorithm presented to e illustrated. RH means that a single large planning problem is approximated as a sequence of smaller problems.
 - Use Heathrow airport containing up to 240 aircrafts (122 arrivals), 126 node, 9am to 12 noon
 - [Background and Motivation](https://github.com/heronyang/airport-simulation/wiki/Background-and-Motivation/_edit)
+
+**An Iterative A* Algorithm for Planning of Airport Ground Movements**
+
+- "Managing uncertainty": time uncertainty, speed uncertainty
+- Allen's algebra (13 relations to compare two intervals)
+- Drawback: "controlling the aircraft speed to ensure separation may lead to unexpected situations where the aircraft speed is very small; as separation constraint is only verified on nodes (and not on edges), a situation where several aircrafts are slowly moving on a busy taxiway is possible"
