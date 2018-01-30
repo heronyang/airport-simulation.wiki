@@ -28,3 +28,9 @@
     - "maintain a population of candidate solutions, have a method (called a fitness function) for evaluating solutions and apply a selection mechanism to guide the algorithm towards good solutions"
     - "a correct encoding of the problem can be key for the successful application of a GA" (a good simulation like ours?)
 - future direction: "robustness and uncertainty"
+
+**Optimization of Taxiway Routing and Runway Scheduling**
+
+- Receding Horizon (RH) formulation and use of iteration in the avoidance constraints allows the scalability of the baseline algorithm presented to e illustrated. RH means that a single large planning problem is approximated as a sequence of smaller problems.
+- Use Heathrow airport containing up to 240 aircrafts (122 arrivals), 126 node, 9am to 12 noon
+- [Background and Motivation](https://github.com/heronyang/airport-simulation/wiki/Background-and-Motivation/_edit)
