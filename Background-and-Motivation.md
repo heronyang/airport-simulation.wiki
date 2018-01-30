@@ -1,1 +1,27 @@
 - The SEASAR (Single European Sky ATM Research) project predicts a doubling in the number of flights between 2005 and 2020. [Atkin2010]
+
+# Settings
+
+## Input parameters [clare2009]
+
+- Airport
+- Aircraft
+- Separation Rules
+- Decision variables
+
+## Constraints
+
+- initial conditions
+- virtual nodes
+- routing constraints
+- taxi timing constraints: speed
+- taxi time constraints: conflict
+- cost-to-go
+- runway scheduling
+- departure runway planning foresight
+
+## Objective
+
+- makespan
+- conflict
+- total taxi time
