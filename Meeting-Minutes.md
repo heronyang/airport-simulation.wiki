@@ -422,3 +422,4 @@ Check [Independent Study](https://github.com/heronyang/airport-simulation/projec
 - [Clare 2009] Why it's globally optimal?
 - How will we define robustness?
 - Which part of the airport are we going to pick? And, which runways are we going to model? [Map link](http://overpass-turbo.eu/s/rFN)
+- Recommended material for learning how to write paper? or, acadamic writing in general.
