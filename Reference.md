@@ -55,6 +55,10 @@
   - an optimization model where the uncertain input parameters have known probability distributions
   - first stage decision: uncertainty is realized; second stage decision: a resource decision
 
+**Balakrishna2009: Application of Reinforcement Learning Algorithms for Predicting Taxi-out Times**
+
+- FAA Aviation System Performance Metric (https://aspm.faa.gov/apm/sys/main.asp)
+
 **Lee-MIT 2008 : Airport Surface Traffic Optimization and Simulation in the Presence of Uncertainties**
 
 - most research optimize scheduling for taxiway and runway separately, this paper is doing them together
