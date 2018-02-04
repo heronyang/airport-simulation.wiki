@@ -54,3 +54,14 @@
   - the input data to a stochastic model is not known with certainty at the time the model is evaluated
   - an optimization model where the uncertain input parameters have known probability distributions
   - first stage decision: uncertainty is realized; second stage decision: a resource decision
+
+**Lee-MIT 2008 : Airport Surface Traffic Optimization and Simulation in the Presence of Uncertainties**
+
+- most research optimize scheduling for taxiway and runway separately, this paper is doing them together
+- simulation tool: [SIMMOD](http://www.atac.com/simmod-pro.html) (not maintained after 2010)
+- it's expected that in the near future, taxi operations will experience a shift from voice to data link
+- literature review
+    - runway scheduling: FCFS -> CPS (add separation, maximum position shift), job shop, MILP
+    - taxiway scheduling: Aircraft Taxi-scheduling Problem (ATP), dynamic programming, node-link network model, dijkstra, Multiple Route Aircraft Taxi Scheduling Problem (MRATSP), Integer Programming (IP), heuristic method, rolling horizon method
+- [Sport And Runway Departure Advisor (SARDA), NASA](https://www.nasa.gov/ames-partnerships/technology/technology-opportunity-spot-and-runway-departure-advisor-sarda)
+- [Surface Operations Data Analysis and Adaptation (SODAA) tool](https://catalog.data.gov/dataset/surface-operations-data-analysis-and-adaptation-tool-project)
