@@ -418,11 +418,26 @@ Check [Independent Study](https://github.com/heronyang/airport-simulation/projec
 ## Questions to discuss
 
 - Our approach belongs to MILP or GA?
+
+__Currently, our approach_ belongs to neither. We're using a version of constraint-based solving that is current in AI approaches._
+
 - What are the virtual nodes?
+
+_???
+_
 - [Clare 2009] Why it's globally optimal?
+
+_I think their approach is not guaranteed to be globally optimal. That's the consequence of the divide-and-conquer approach._
+
 - How will we define robustness?
+
+_I think we can use the same definition we've used previously._
+
 - Which part of the airport are we going to pick? And, which runways are we going to model? [Map link](http://overpass-turbo.eu/s/rFN)
+
 - Recommended material for learning how to write paper? or, acadamic writing in general.
+
+_Learn by doing! :) _
 
 ## **Review of Clare and Richard 2011**
 
