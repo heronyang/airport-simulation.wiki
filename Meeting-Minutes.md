@@ -423,3 +423,37 @@ Check [Independent Study](https://github.com/heronyang/airport-simulation/projec
 - How will we define robustness?
 - Which part of the airport are we going to pick? And, which runways are we going to model? [Map link](http://overpass-turbo.eu/s/rFN)
 - Recommended material for learning how to write paper? or, acadamic writing in general.
+
+## Review of Clare and Richard 2011
+
+“Rolling Horizon” (RH) Scheduling. This is our approach as well, although we propose some changes.
+
+Motivation: Divide a large problem into a sequence of smaller problems. This makes computation quicker and also addresses the fact that because of uncertainty, a lot of computation of future plans is potentially wasted.  
+
+Assumes a graphical (node-link) model of airport surface. Assigns a planning horizon of k future nodes. At each planning episode, each active aircraft (i.e. one in the system) is scheduled for the next k nodes. k is the planning horizon. There is also an execution horizon (in time units) which is the time between replanning.  
+
+The input parameters to the problem are:
+
+The airport parameters (node-link model, designated gate, spot and runway nodes)
+Fixed aircraft parameters (arriving/departing, origin time, start/destination nodes, maximum/minimum speed limits)
+Dynamic aircraft parameters (active/inactive, current position, current origin/designation node
+Separation rules (temporal separation limits between aircraft on surface)
+
+Decision variables:
+Route of aircraft (note that this is pre-determined in our current implementation) R(a,k): the k-th node in aircraft a’s route 
+Time at which aircraft passes the nth node in its plan T(a,n)
+
+The planning solution operates as follows. The first step is to generate paths for all active aircraft. The second step is to do conflict resolution for the resulting schedule. Conflict resolution is an iterative process. We have a list of constraints. For each constraint, we check whether the schedule violates the constraint. If it does, we add a new constraint to the schedule that prevents the violation from occurring. The process is repeated until the schedule is conflict-free. 
+
+Constraints:
+
+Initial conditions: the first node in the plan will be the next node from the aircraft’s current location at the beginning of the planning cycle; the time it reaches that node is a function of its velocity, and whether it’s entering or exiting the system.
+Routing constraints: the route must be possible given the airport connectivity; also there can’t be circular movement or backing up movement. 
+Speed constraints: movement must be consistent with aircraft speed capabilities;
+Separation constraints: if two routes involving different aircraft intersect the same node, the time between the aircraft appearing at the node must be greater than some minimum time.
+Cost-to-go constraint. A variable tD stores a prediction of the time it will take from the end of the planning horizon to the end of the route (runway or gate). The use of this variable is somewhat vague but it seems to ensure that the route chosen during the planning horizon remains the shortest path available. 
+Runway scheduling constraint (departures only). This ensures proper separation at the runway, using the variable tD. Note: I don’t think this constraint is required if we assume that the terminal node for departures is a queue. 
+
+Cost function: a weighted sum of the longest taxi time of all active aircraft, the total taxi time over all the aircraft, and the total taxi distance. 
+
+Implementation: To implement this solution they use Mixed Integer Linear Programming (MILP). Instead of this, we are considering maintaining the graphical model and doing conflict resolution using an algorithm that inserts resolving constraints directly into the schedule. This is similar to approaches in AI planning and scheduling. 
