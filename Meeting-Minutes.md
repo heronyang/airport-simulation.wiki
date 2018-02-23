@@ -482,3 +482,13 @@ Runway scheduling constraint (departures only). This ensures proper separation a
 Cost function: a weighted sum of the longest taxi time of all active aircraft, the total taxi time over all the aircraft, and the total taxi distance. 
 
 Implementation: To implement this solution they use Mixed Integer Linear Programming (MILP). Instead of this, we are considering maintaining the graphical model and doing conflict resolution using an algorithm that inserts resolving constraints directly into the schedule. This is similar to approaches in AI planning and scheduling. 
+
+# More notes on uncertainty 
+
+In Hanbong Lee's Thesis, he identified the following sources of uncertainty on the airport surface:
+
+* Pushback times from gates  (departures): the difference between scheduled pushback and actual pushback
+* Taxiway entrance (arrivals): There are sometimes many exits from the runway onto the taxiway; the pilot will make the choice. 
+* Taxi or ramp area speeds (arrivals and departures): the speed of the aircraft at any point
+* Separation times between takeoff (departures): how much time there is between successive takeoffs.
+
