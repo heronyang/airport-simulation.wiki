@@ -492,3 +492,11 @@ In Hanbong Lee's Thesis, he identified the following sources of uncertainty on t
 * Taxi or ramp area speeds (arrivals and departures): the speed of the aircraft at any point
 * Separation times between takeoff (departures): how much time there is between successive takeoffs.
 
+# Schedule under Uncertainty
+
+$$P_r$$: the possibility of moving to the next node at a node in the real world
+$$P_p$$: the possibility of moving to the next node at a node in the prediction
+$$Cost_p(schedule)$$: cost function of a schedule, used for evaluating a schedule while scheduling
+$$Cost_r(simulation)$$: cost function of a simulation run, used for evaluating a scheduler at the end of a simulation
+
+Approach #1 (Robert): Resolves the conflicts (add delays to the aircraft with lower priority) that happens with possibility $$P_c$$ larger than the predefined threshold $$P_threshold$$.
