@@ -491,3 +491,22 @@ In Hanbong Lee's Thesis, he identified the following sources of uncertainty on t
 * Taxiway entrance (arrivals): There are sometimes many exits from the runway onto the taxiway; the pilot will make the choice. 
 * Taxi or ramp area speeds (arrivals and departures): the speed of the aircraft at any point
 * Separation times between takeoff (departures): how much time there is between successive takeoffs.
+
+# Experiment Plans
+
+Parameters
+- uncertainty (% of the amount, delay time):
+ - small: 0.2, medium: 0.5, large: 0.9
+- reschedule time + resolve_conflicts_time
+- (delay added to solve conflicts)
+
+Metric
+- # of conflicts
+- makaspan
+- delay
+- queue size
+
+Problem
+- execution cost (time)
+
+100 > n > 10
