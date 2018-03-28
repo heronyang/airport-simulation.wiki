@@ -496,12 +496,12 @@ In Hanbong Lee's Thesis, he identified the following sources of uncertainty on t
 
 Parameters
 - uncertainty (% of the amount, delay time):
- - small: 0.2, medium: 0.5, large: 0.9
+  - small: 0.2, medium: 0.5, large: 0.9
 - reschedule time + resolve_conflicts_time
 - (delay added to solve conflicts)
 
 Metric
-- # of conflicts
+- number of conflicts
 - makaspan
 - delay
 - queue size
