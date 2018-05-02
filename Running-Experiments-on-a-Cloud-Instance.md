@@ -34,6 +34,10 @@ Once we've edited the batch plan, we can run it now! For example:
 
 ```
 $ ./simulator.py -f batch_plans/sfo-terminal-2-uc-failed-spot.yaml
+Starting the simulation in batch mode
+Running simulation with uncertainty.prob_hold = 0.000000 (nth = 0)
+2018-05-02 18:49:12,849 Done
+...
 ```
 
 ## View the result
