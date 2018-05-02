@@ -15,6 +15,7 @@ To avoid our session be lost after we disconnect, we always create a new session
 
 ```
 $ screen -RR
+$ cd airport-simulation
 ```
 
 ## Edit a Batch Simulation
@@ -51,3 +52,15 @@ To download the data to a local machine, please use `scp` like the following com
 ```
 $ scp -i <folder_path_to_where_your_key_stores>/asset2.pem -r ubuntu@35.170.55.208:~/airport-simulation/batch_output/<batch_output_name>/ .
 ```
+
+## (Optional) Visualizing One of the Simulation Result
+
+Step 1: Run the following command on the cloud instance:
+
+```
+./visualization/server.py
+```
+
+Step 2: Open the browser on your local machine and visit: http://35.170.55.208:5000/
+
+Step 3: Select an experiment result from the left bottom dropdown list. It should start to load the data. **Please  wait for around 1~2 minutes for it to load the data.** After the data is loaded, the right bottom should display "00:00" instead of "loading". Then, you can click on the arrow buttons or "auto-play" button to view the results.
