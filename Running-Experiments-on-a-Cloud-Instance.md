@@ -4,14 +4,18 @@ Running a batch experiment may take few minutes to hours, so we run it on a clou
 
 We skipped the details of allocating a Cloud Instance; instead, we start from a running instance and a given key to access it.
 
-  $ chmod 600 <folder_path_to_where_your_key_stores>/asset2.pem
-  $ ssh -i <folder_path_to_where_your_key_stores>/asset2.pem ubuntu@35.170.55.208
+```
+$ chmod 600 <folder_path_to_where_your_key_stores>/asset2.pem
+$ ssh -i <folder_path_to_where_your_key_stores>/asset2.pem ubuntu@35.170.55.208
+```
 
 ## Create a GNU Screen Session
 
 To avoid our session be lost after we disconnect, we always create a new session or resume the previous one before starting.
 
-  $ screen -RR
+```
+$ screen -RR
+```
 
 ## Edit a Batch Simulation
 
@@ -28,7 +32,9 @@ You can edit them using `vim`.
 
 Once we've edited the batch plan, we can run it now! For example:
 
-  $ ./simulator.py -f batch_plans/sfo-terminal-2-uc-failed-spot.yaml
+```
+$ ./simulator.py -f batch_plans/sfo-terminal-2-uc-failed-spot.yaml
+```
 
 ## View the result
 
@@ -38,4 +44,6 @@ For multiple individual simulations executed by a batch run, you can find the re
 
 To download the data to a local machine, please use `scp` like the following command on your local machine, or a visualized tool like [CyberDuck](https://cyberduck.io/).
 
-  $ scp -i <folder_path_to_where_your_key_stores>/asset2.pem -r ubuntu@35.170.55.208:~/airport-simulation/batch_output/<batch_output_name>/ .
+```
+$ scp -i <folder_path_to_where_your_key_stores>/asset2.pem -r ubuntu@35.170.55.208:~/airport-simulation/batch_output/<batch_output_name>/ .
+```
