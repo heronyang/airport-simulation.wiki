@@ -12,4 +12,4 @@ This document describes the steps of expanding the existing SFO Terminal 2 surfa
 
 6. Run `data/sfo-terminal-2-expaneded/generate_scenario.py` to generate a new scenario.
 
-7. Run `python3 -m unittest discover tests` to make sure the name link-node model is correct and doesn't break existing test.
+7. Run `python3 -m unittest discover tests` to make sure the new link-node model is correct and doesn't break existing test.
