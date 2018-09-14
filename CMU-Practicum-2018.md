@@ -1,1 +1,0 @@
-These pages will record notes taken during 2018 practicum.
